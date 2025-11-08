@@ -1,0 +1,155 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: url('loginform.jpg') no-repeat center center / cover;
+    color: #fff;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Optional background blur for entire page */
+body::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(5px);
+    z-index: -1;
+}
+
+/* Header */
+header {
+    position: absolute;
+    top: 20px;
+    text-align: center;
+    color: white;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+/* Glassmorphism Container */
+.login-container {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    padding: 40px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-container h1 {
+    margin-bottom: 20px;
+    font-size: 2em;
+    color: #ffffff;
+}
+
+/* Form Elements */
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-size: 1rem;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+    backdrop-filter: blur(10px);
+}
+
+.input-group input::placeholder {
+    color: #e0e0e0;
+}
+
+.input-group input:focus {
+    background: rgba(255, 255, 255, 0.3);
+    outline: 2px solid #4CAF50;
+}
+
+/* Login Button */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background-color: rgba(76, 175, 80, 0.7);
+    border: none;
+    color: white;
+    font-size: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Error Message */
+.error {
+    color: #ff4e4e;
+    margin-bottom: 20px;
+}
+
+/* Footer Link */
+.ftr {
+    color: #aef1ae;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.ftr:hover {
+    text-decoration: underline;
+}
+/* Password Wrapper */
+.password-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-wrapper input[type="password"],
+.password-wrapper input[type="text"] {
+    width: 100%;
+    padding-right: 40px; /* space for eye icon */
+}
+
+/* Eye Icon Styling */
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    cursor: pointer;
+    color: #ffffffb3;
+    font-size: 1.1rem;
+    user-select: none;
+}
+
+.toggle-password:hover {
+    color: #ffffff;
+}
